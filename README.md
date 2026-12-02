@@ -1,4 +1,3 @@
-# Demo Website Bisnis 
 # Website Company Profile — Versi DEMO (Free)
 
 Contoh **website bisnis / company profile** dengan panel admin (CMS sederhana), dibuat dengan
